@@ -1,0 +1,3 @@
+HSPLcom/yogi/scan/**->**(**)**
+Lcom/yogi/scan/**;
+HSPLkotlin/**->**(**)**
